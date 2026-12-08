@@ -1,5 +1,4 @@
 import { createGlobalStyle } from 'styled-components';
-import type { theme } from './theme/theme';
 
 export const GlobalStyles = createGlobalStyle`
   @import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;700&family=Poppins:wght@400;600&display=swap');
